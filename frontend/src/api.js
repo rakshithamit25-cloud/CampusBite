@@ -18,7 +18,8 @@ export function clearStudent() {
 
 async function request(path, options = {}) {
   const student = getStudent();
-  const url = new URL(path, window.location.origin);
+  const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "";
+  const url = new URL(path, API_BASE_URL || window.location.origin);
   if (student?.id && !url.searchParams.has("student_id") && path.startsWith("/api/") && path !== "/api/session") {
     if (options.method && options.method !== "GET") {
       url.searchParams.set("student_id", student.id);
