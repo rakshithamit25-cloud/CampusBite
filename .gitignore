@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
+.pytest_cache/
+.mypy_cache/
+node_modules/
+dist/
+.DS_Store
+frontend/dist/
+backend/campusbite.db
+*.log
+.vscode/
+.idea/
